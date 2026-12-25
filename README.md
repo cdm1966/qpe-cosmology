@@ -1,12 +1,12 @@
 # QPE cosmology: verification package
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24247908.svg)](https://doi.org/10.5281/zenodo.24247908)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24247907.svg)](https://doi.org/10.5281/zenodo.24247907)
 
 This repository contains the code that produces every number and table in
 
 > Chen, D.-M. 2026, *Cosmological Tests of Scale-Dependent Quantum Potential Energy:
 > Type Ia Supernovae, Full-Spectrum CMB, and Baryon Acoustic Oscillations*,
-> MNRAS (submitted).
+> Physics of the Dark Universe (submitted).
 
 The aim is narrow and practical: **anyone can check the published fit quality
 in a few seconds, and reproduce it from scratch in under twenty minutes.**
@@ -128,7 +128,7 @@ The published parameter values are collected at the top of the module in
 Two points where the code is deliberately explicit:
 
 * `CMB_PARAMS` holds the **full-precision** posterior medians of the archived
-  chain, not the rounded values printed in Table 2 of the paper. Using the
+  chain, not the rounded values printed in Table 3 of the paper. Using the
   rounded values shifts the CMB chi^2 by about 6.
 * `CMBProjector` fixes the behaviour of the two-branch change of variable for
   `u` below the value of `C` at the horizon (the `left=`/`right=` arguments
@@ -150,9 +150,9 @@ Timings on a 2026 desktop CPU, single core.
 
 * The MCMC sampler (`emcee`) that produced the chains, and the chains
   themselves. Everything the chains were used for---the posterior medians of
-  Table 2 and the corner plots of Figs. 5 and C1---can be reproduced from
+  Table 3 and the corner plots of Figs. 5 and C.1---can be reproduced from
   `CMB_PARAMS`; the thinned chains are available from the author on request.
-* The scripts that draw Figs. 2, 4, 5 and B1. Each is a thin wrapper around
+* The scripts that draw Figs. 2, 4, 5 and C.1. Each is a thin wrapper around
   `qpe_model.py`: for Fig. 4, `CMBProjector(...).Dl_model(CMB_PARAMS)`
   reproduces the model curve.
 
@@ -164,7 +164,7 @@ If you use this code, please cite both the paper and the archived version:
 
 ```
 Chen, D.-M. (2026). QPE cosmology: verification package [Computer software].
-Zenodo. https://doi.org/10.5281/zenodo.24247908
+Zenodo. https://doi.org/10.5281/zenodo.24247907
 ```
 
 That DOI is the *concept* DOI: it represents all versions of the package and

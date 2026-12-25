@@ -178,7 +178,7 @@ def sn_chi2(data_file, params=None, z_col="zHD", mu_col="MU_SH0ES",
 # --------------------------------------------------------------------------
 
 def boltzmann_lcdm(z, H0=67.4, om=0.315):
-    """Flat-LCDM distances for the comparison of Fig. 5.  [Mpc]"""
+    """Flat-LCDM distances for the comparison of Fig. 6.  [Mpc]"""
     z = np.atleast_1d(np.asarray(z, dtype=float))
     zz = np.linspace(0.0, max(z.max() * 1.2, 3.0), 5000)
     E = np.sqrt(om * (1.0 + zz) ** 3 + (1.0 - om))
